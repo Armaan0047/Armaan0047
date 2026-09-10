@@ -15,7 +15,7 @@
 
 ## 📚 Currently Learning
 - Object Oriented Programming (OOPS)
-- Data Structures (start soon)
+- Data Structures 
 - Web Development
 
 ---
