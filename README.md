@@ -1,53 +1,29 @@
-<h1 align="center">Mohd Armaan Tak</h1>
-<p align="center"><strong>Full-Stack Developer | AI &amp; Automation | B.Tech CSE Student</strong></p>
+<h1 align="center">Hey, I'm Armaan 👋</h1>
+
+<p align="center"><b>Full-Stack Development · AI &amp; Automation</b></p>
+
 <p align="center">
-  <a href="https://armaantak.me/">Portfolio</a> ·
-  <a href="https://github.com/Armaan0047?tab=repositories">Repositories</a>
+  CSE student from Jaipur, India.<br>
+  I like building useful software and automating the repetitive stuff.
+</p>
+
+<p align="center">
+  <a href="https://armaantak.me/"><b>armaantak.me</b></a> &nbsp;·&nbsp; Open to internships
 </p>
 
 ---
 
-### About me
+### What I'm building
 
-I'm a computer science engineering student at Poornima Institute of Engineering & Technology, Jaipur, building practical software that connects AI, automation and full-stack development.
+- [**Sonskyn**](https://sonskyn-field-pwa.vercel.app/) — Healthcare CRM &amp; offline-first PWA.
+- **Channel Desk** — AI-powered YouTube automation studio.
+- [**KisanSetu**](https://kisansetu-lake.vercel.app/login) — Agricultural marketplace for SIH 2026.
+- [**Armaan tvOS**](https://github.com/Armaan0047/armaan-tvos) — Native Android TV customization.
 
-- I develop end-to-end applications, from interfaces and APIs to databases and automated workflows.
-- My current interests include AI agents, content automation, local-first applications and Android development.
-- Open to internships in full-stack development, AI & automation, and software engineering in Jaipur.
+### Tech I work with
 
-### Featured projects
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,java,react,nextjs,tailwind,fastapi,postgres,supabase,git&amp;perline=10" alt="Python, TypeScript, Java, React, Next.js, Tailwind CSS, FastAPI, PostgreSQL, Supabase and Git" />
+</p>
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **Sonskyn** | Healthcare field-work CRM for doctor visits, daily reporting, tour planning and follow-ups, with offline PWA support. | [Live app](https://sonskyn-field-pwa.vercel.app/) |
-| **Channel Desk** | Local-first multi-channel YouTube automation platform with AI research, external video generator integrations, quality gates, scheduling and analytics-driven improvement. | [Portfolio](https://armaantak.me/) |
-| **KisanSetu** | Multilingual agricultural marketplace prototype for farmer-buyer matching, price discovery and explainable recommendations. Built with Team BruteForce for SIH 2026. | [Live demo](https://kisansetu-lake.vercel.app/login) |
-| **Armaan tvOS** | Native Android TV customization project with a redesigned interface, recent apps, memory and storage monitoring, and remote-control enhancements. | [Source code](https://github.com/Armaan0047/armaan-tvos) |
-
-### Technical toolkit
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, Java, C++ |
-| Frontend | React, Next.js, Tailwind CSS, Vite |
-| Backend | FastAPI, Fastify, Node.js, REST APIs |
-| Databases | PostgreSQL, Supabase, SQLite, SQLAlchemy |
-| AI & automation | Gemini API, Ollama, YouTube APIs, FFmpeg, OpenCV, Playwright |
-| Development tools | Git, GitHub, VS Code, Vercel |
-| Platforms | Progressive Web Apps, Android TV |
-
-### Hackathons
-
-**Smart India Hackathon 2026 — Institutional Internal Round Qualifier**  
-Team BruteForce · Poornima Institute of Engineering & Technology · November 2026
-
-- Secured rank **21** in the institutional internal round.
-- Collaborated on **KisanSetu** (SIH26132), addressing agricultural market linkages and price discovery for farmers.
-
-### Let's connect
-
-I'm interested in building useful products, collaborating on engineering projects and learning through hands-on development.
-
-**Portfolio:** [armaantak.me](https://armaantak.me/)
-
-<p align="center"><em>Build useful software. Keep learning. Iterate with purpose.</em></p>
+<sub>SIH 2026 · Internal Round Qualifier · Team BruteForce · Rank 21</sub>
