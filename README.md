@@ -3,7 +3,7 @@
 <p align="center"><b>Full-Stack Development · AI &amp; Automation</b></p>
 
 <p align="center">
-  CSE student from Jaipur, India.<br>
+  Second-year B.Tech CSE student from Jaipur, India.<br>
   I like building useful software and automating the repetitive stuff.
 </p>
 
